@@ -131,5 +131,33 @@
       "linkedinPhoto": "",
       "linkedinBanner": ""
     }
+  },
+  {
+    "name": "Nicolas Laporte",
+    "role": "Cadreur-monteur",
+    "city": "Montpellier",
+    "tags": ["Réalisation", "cadrage", "montage"],
+    "dispo": true,
+    "bio": "",
+    "email": "nicolas.laportepellet@gmail.com",
+    "site": "",
+    "instagram": "https://www.instagram.com/laportebonjour",
+    "behance": "",
+    "linkedin": "",
+    "photo": ""
+  },
+  {
+    "name": "Theo Fouque",
+    "role": "Développeur web",
+    "city": "Montpellier",
+    "tags": ["cloud", "web", "ia"],
+    "dispo": true,
+    "bio": "",
+    "email": "theo.fouque@cent-deux.fr",
+    "site": "",
+    "instagram": "https://www.instagram.com/lacentdeux/",
+    "behance": "",
+    "linkedin": "https://www.linkedin.com/company/centdeux/home/",
+    "photo": ""
   }
 ]
