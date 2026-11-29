@@ -159,5 +159,19 @@
     "behance": "",
     "linkedin": "https://www.linkedin.com/company/centdeux/home/",
     "photo": ""
+  },
+  {
+    "name": "Charlotte Lesobre",
+    "role": "Designer graphique",
+    "city": "Montpellier",
+    "tags": ["Design graphique", "branding", "illustration"],
+    "dispo": true,
+    "bio": "",
+    "email": "lesobre.charlotte@gmail.com",
+    "site": "",
+    "instagram": "https://www.instagram.com/studio.macha_",
+    "behance": "https://www.behance.net/lesobrecharlotte",
+    "linkedin": "https://www.linkedin.com/in/charlotte-lesobre/",
+    "photo": ""
   }
 ]
