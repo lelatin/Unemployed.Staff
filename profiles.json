@@ -173,5 +173,19 @@
     "behance": "https://www.behance.net/lesobrecharlotte",
     "linkedin": "https://www.linkedin.com/in/charlotte-lesobre/",
     "photo": ""
+  },
+  {
+    "name": "Gaetan Darrort",
+    "role": "Développeur web",
+    "city": "Avignon",
+    "tags": ["web", "audit", "formation"],
+    "dispo": true,
+    "bio": "Cofondateur de Cent Deux, une agence web implantée à Montpellier et à Avignon. Avec mon associé, nous concevons des solutions numériques qui vous appartiennent vraiment : sites web, applications mobiles et intégration cloud. Nous réalisons également des audits de vos applications web et mobiles pour en améliorer la performance, la sécurité et la qualité.",
+    "email": "gaetan.darrort@cent-deux.fr",
+    "site": "https://cent-deux.fr/",
+    "instagram": "https://www.instagram.com/lacentdeux/",
+    "behance": "",
+    "linkedin": "https://www.linkedin.com/company/centdeux/home/",
+    "photo": ""
   }
 ]
