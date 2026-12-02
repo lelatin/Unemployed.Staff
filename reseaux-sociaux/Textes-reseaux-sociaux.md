@@ -21,6 +21,8 @@ Site : https://lelatin.github.io/Unemployed.Staff/
 | LinkedIn | Bannière des profils perso (fondateurs, membres) | `linkedin/linkedin_profil-perso_banniere_1584x396.png` | 1584 × 396 (460 px libres à gauche pour la photo) |
 | LinkedIn | 9 posts | `linkedin/posts/` | 1080 × 1350 |
 
+La photo de profil est l'export du plan de travail « 68 - photo de profil RS » de la charte (étiquette orange sur Tapis uni), identique sur les trois réseaux.
+
 Les 9 posts sont les mêmes sur les trois réseaux : une seule campagne, la même voix partout. Les fichiers sont simplement rangés par réseau pour que chacun trouve les siens.
 
 **Instagram n'a pas de bannière.** L'équivalent, ce sont les couvertures de stories « À la une », sous la bio : Profils, Comment ça marche, Contact, Rejoindre, Montpellier.

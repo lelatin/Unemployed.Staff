@@ -301,9 +301,11 @@ def build():
         n = f(f'post-{i:02d}')
         for net in ('instagram', 'facebook', 'linkedin'):
             job(n, f'{net}/posts', f'{net}_post-{i:02d}_1080x1350.png', W, H)
-    profil('profil')
+    # Photo de profil : export direct du plan de travail « 68 - photo de profil RS » de la charte
+    # (sources/photo-de-profil_charte-PT68.png), copié tel quel sur les trois réseaux.
     for net in ('instagram', 'facebook', 'linkedin'):
-        job('profil', net, f'{net}_photo-de-profil_1080x1080.png', 1080, 1080)
+        (OUT / net).mkdir(parents=True, exist_ok=True)
+        (OUT / net / f'{net}_photo-de-profil_1080x1080.png').write_bytes((ROOT / 'photo-de-profil_charte-PT68.png').read_bytes())
     banniere_facebook('banniere-facebook'); job('banniere-facebook', 'facebook', 'facebook_couverture_1640x624.png', 1640, 624)
     banniere_linkedin_page('banniere-linkedin-page'); job('banniere-linkedin-page', 'linkedin', 'linkedin_page-entreprise_banniere_1128x191@2x.png', 2256, 382)
     banniere_linkedin_profil('banniere-linkedin-profil'); job('banniere-linkedin-profil', 'linkedin', 'linkedin_profil-perso_banniere_1584x396.png', 1584, 396)
