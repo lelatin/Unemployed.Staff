@@ -299,3 +299,76 @@ Les visuels sont générés par `sources/build.py` (textes, couleurs, positions)
 1. Change le texte dans `build.py`.
 2. Lance `python sources/build.py` (ou `python sources/build.py post-05` pour un seul visuel).
 Les PNG sont régénérés dans les dossiers de chaque réseau.
+
+---
+
+## 7. Deuxième vague Instagram : P10 à P15
+
+Six posts pour après les 9 premiers, dans `instagram/posts/` (`instagram_post-10` à `-15`). Ils alternent les deux publics (clients et freelances) et ajoutent de l'interaction (commentaires, sondage).
+
+Publiés de P10 à P15, ils forment deux nouvelles rangées au-dessus des premières, et le damier continue (aperçu : `apercus/grille-instagram-15.png`) :
+
+| | | |
+|---|---|---|
+| P15 · Tapis | **P14 · Orange** | P13 · Tapis |
+| P12 · Papier | P11 · Tapis | P10 · Papier |
+| P9 · Tapis | P8 · Papier | P7 · Tapis |
+
+### P10 · Papier · « Un bon brief en 3 lignes. » (côté clients)
+> Avant d'écrire à un freelance, trois lignes suffisent :
+> 1. Le métier : qui tu cherches.
+> 2. Le délai : pour quand, et à quel rythme.
+> 3. Le budget : une fourchette suffit pour démarrer.
+> Le reste, vous le réglez ensemble, en direct. Lien en bio.
+>
+> #brief #freelance #montpellier #entrepreneur #pme #conseil
+
+**Texte alternatif :** Visuel crème, tampon « Côté clients ». Titre « Un bon brief en 3 lignes. ». Trois cartes : 1 Le métier, 2 Le délai, 3 Le budget.
+
+### P11 · Tapis · « Pourquoi ce nom ? »
+> Unemployed : pas de poste fixe, pas de chaise attitrée.
+> Staff : toujours de l'équipe, sur un tournage comme à un festival.
+> Et le point entre les deux, c'est toi : le freelance qui s'installe. 🪑
+>
+> #branding #nomdemarque #freelance #montpellier
+
+**Texte alternatif :** Visuel vert, tampon « Notre nom ». Titre « Pourquoi ce nom ? ». Carte en trois lignes : Unemployed, pas de poste fixe ; Staff, toujours de l'équipe ; un point orange, le point c'est toi, le freelance qui s'installe.
+
+### P12 · Papier · « On parle comme toi. »
+> Chez nous, on dit « Écris-lui en un clic. », pas « Veuillez prendre contact avec le prestataire. »
+> Phrases courtes, verbes d'action, zéro jargon.
+> À toi : donne-nous la pire phrase de jargon que tu aies lue 👇
+>
+> #communication #redaction #jargon #freelance
+
+**Texte alternatif :** Visuel crème, tampon « Ton et voix ». Titre « On parle comme toi. ». Tableau On dit / On évite : Écris-lui en un clic / Veuillez prendre contact avec le prestataire ; Disponible pour une mission / En recherche active d'opportunités ; Né entre potes / Écosystème collaboratif innovant.
+
+### P13 · Tapis · « Ton Behance, rangé tout seul. » (côté freelances)
+> Tu as déjà un Behance ? Tes projets s'affichent sur ta carte de l'annuaire, et se mettent à jour tout seuls.
+> Une vitrine de plus, zéro travail en plus. Rejoins l'annuaire, lien en bio.
+>
+> #behance #portfolio #freelance #graphiste #montpellier
+
+**Texte alternatif :** Visuel vert. Titre « Ton Behance, rangé tout seul. ». Exemple de carte de profil avec trois vignettes de projets importés depuis Behance. Bouton : Rejoins l'annuaire.
+
+### P14 · Orange · « Un métier, pas une pause. »
+> Freelance, ce n'est pas « en attendant », ni « entre deux postes ».
+> C'est un choix, et un savoir-faire. Les profils de l'annuaire sont là pour le prouver.
+>
+> #freelance #independant #entrepreneuriat #montpellier #creatifs
+
+**Texte alternatif :** Visuel orange. Titre « Un métier, pas une pause. ». Texte : Freelance, ce n'est pas « en attendant », ni « entre deux postes ». C'est un choix, et un savoir-faire. Étiquette noire avec la chaise pliante.
+
+### P15 · Tapis · « Tu bosses où, toi ? »
+> Question du jour, freelances de Montpellier :
+> A · Au café
+> B · En coworking
+> C · À la médiathèque
+> D · Chez toi
+> Réponds en commentaire avec ta lettre, et ton spot préféré si tu veux le partager ☕
+>
+> #montpellier #freelancemontpellier #coworking #teletravail #communaute
+
+**Texte alternatif :** Visuel vert, tampon « Montpellier ». Titre « Tu bosses où, toi ? ». Quatre réponses : A Au café, B En coworking, C À la médiathèque, D Chez toi. Bouton : Réponds en commentaire.
+
+> En story, tu peux doubler P15 avec le sticker **Sondage** (quatre choix) pour récolter plus de réponses.

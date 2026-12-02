@@ -291,6 +291,107 @@ def post09(n):  # Tapis — ancrage Montpellier
 
 POSTS = [post01, post02, post03, post04, post05, post06, post07, post08, post09]
 
+# ================================================================= POSTS 10 à 15 (Instagram, 2e vague)
+def steps_cards(items, y0, step=200, hcard=176):
+    out = ''
+    for i, (k, col, t, d) in enumerate(items):
+        out += A(M, y0 + i * step, f'<div class="card" style="height:{hcard}px;display:flex;align-items:center;gap:34px;padding:0 40px">'
+                 f'<div class="num" style="width:84px;height:84px;flex:none;font-size:42px;background:{C[col]}">{k}</div>'
+                 f'<div><h3 style="font-size:44px">{t}</h3><div class="body" style="font-size:29px;margin-top:6px">{d}</div></div></div>', 936)
+    return out
+
+def post10(n):  # Papier — côté clients : le brief
+    b = (A(M, M, logo(58, 'papier'))
+         + A(730, 96, tampon('Côté clients', 18, 6, C['encre']))
+         + A(M, 236, title(['Un bon brief', '[en 3 lignes.|orange]'], 140))
+         + steps_cards([('1', 'orange', 'Le métier', 'Graphiste, photographe, monteur&nbsp;: qui tu cherches.'),
+                        ('2', 'jaune', 'Le délai', 'Pour quand, et à quel rythme.'),
+                        ('3', 'menthe', 'Le budget', 'Une fourchette suffit pour démarrer.')], 590)
+         + A(M, 1220, '<div class="body" style="font-size:27px;color:#6a5f4a">Le reste, vous le réglez ensemble, en direct.</div>', 936))
+    return page(n, W, H, b, 'papier')
+
+def post11(n):  # Tapis — pourquoi ce nom
+    rows = [('Unemployed', C['papier'], 'Pas de poste fixe, pas de chaise attitrée.'),
+            ('Staff', C['papier'], 'Toujours de l’équipe, sur un tournage comme à un festival.'),
+            ('<span style="display:inline-block;width:44px;height:44px;border-radius:50%;background:#ff5a1f"></span>', None, 'Le point, c’est toi&nbsp;: le freelance qui s’installe.')]
+    inner = ''
+    for i, (w, _, d) in enumerate(rows):
+        sep = 'border-top:2px solid #f0e0bd;' if i else ''
+        inner += (f'<div style="display:flex;align-items:center;gap:30px;padding:30px 0;{sep}">'
+                  f'<div class="t" style="font-size:{90 if i == 2 else 52}px;width:300px;flex:none;line-height:.9">{w}</div>'
+                  f'<div class="body" style="font-size:30px">{d}</div></div>')
+    b = (A(M, M, logo(58, 'tapis'))
+         + A(780, 92, tampon('Notre nom', 19, 6, 'rgba(255,243,220,.85)'))
+         + A(M, 236, title(['Pourquoi', '[ce nom ?|jaune]'], 170))
+         + A(M, 690, f'<div class="card" style="padding:14px 44px">{inner}</div>', 936))
+    return page(n, W, H, b)
+
+def post12(n):  # Papier — on parle comme toi
+    rows = [('Écris-lui en un clic.', 'Veuillez prendre contact avec le prestataire.'),
+            ('Disponible pour une mission', 'En recherche active d’opportunités'),
+            ('Né entre potes', 'Écosystème collaboratif innovant')]
+    cell = 'padding:26px 30px;font-size:29px;line-height:1.25;'
+    tbl = ('<div class="card" style="overflow:hidden;display:grid;grid-template-columns:1fr 1fr">'
+           f'<div style="{cell}background:#7cf0c3;font-weight:800;font-size:36px;border-bottom:3px solid #17140f;border-right:3px solid #17140f">✓ On dit</div>'
+           f'<div style="{cell}background:#ff5a1f;font-weight:800;font-size:36px;border-bottom:3px solid #17140f">✕ On évite</div>')
+    for i, (a, e) in enumerate(rows):
+        bt = 'border-top:2px solid #f0e0bd;' if i else ''
+        tbl += (f'<div style="{cell}{bt}font-weight:600;border-right:3px solid #17140f">{a}</div>'
+                f'<div style="{cell}{bt}color:#6a5f4a">{e}</div>')
+    tbl += '</div>'
+    b = (A(M, M, logo(58, 'papier'))
+         + A(760, 96, tampon('Ton et voix', 18, 6, C['encre']))
+         + A(M, 236, title(['On parle', '[comme toi.|jaune]'], 160))
+         + A(M, 640, tbl, 936)
+         + A(M, 1200, '<div class="body" style="font-size:28px;color:#6a5f4a">Phrases courtes, verbes d’action, zéro jargon.</div>', 936))
+    return page(n, W, H, b, 'papier')
+
+def post13(n):  # Tapis — Behance
+    thumbs = ''.join(f'<div style="flex:1;height:200px;border:3px solid #17140f;border-radius:18px;background:{c};'
+                     f'display:flex;align-items:flex-end;padding:14px 16px;font-family:Mono;font-size:18px;letter-spacing:.12em">PROJET {i+1}</div>'
+                     for i, c in enumerate([C['peche'], C['lilas'], C['menthe']]))
+    card = (f'<div class="card" style="padding:36px 40px">'
+            f'<div style="display:flex;gap:28px;align-items:center">'
+            f'<div class="pastille" style="width:110px;height:110px;flex:none;font-size:40px;background:#a0c4ff;border-radius:22px">TOI</div>'
+            f'<div><div style="font-weight:800;font-variation-settings:\'opsz\' 48;font-size:42px;letter-spacing:-.02em">Ton nom</div>'
+            f'<div style="font-weight:600;font-size:28px;margin-top:4px">Cadreur-monteur · Montpellier</div></div></div>'
+            f'<div style="display:flex;gap:18px;margin-top:30px">{thumbs}</div>'
+            f'<div class="body" style="font-size:24px;color:#6a5f4a;margin-top:18px">Importés depuis Behance, mis à jour tout seuls.</div></div>')
+    b = (A(M, M, logo(58, 'tapis'))
+         + A(M, 236, title(['Ton Behance,', '[rangé tout seul.|orange]'], 124))
+         + A(M, 590, card, 936)
+         + A(M, 1130, btn('Rejoins l’annuaire : lien en bio', 'jaune')))
+    return page(n, W, H, b)
+
+def post14(n):  # Orange — un métier, pas une pause
+    b = (A(M, M, logo(58, 'orange'))
+         + A(790, 96, tampon('Freelance', 18, 6, C['encre']))
+         + A(M, 250, title(['Un métier,', '[pas une pause.|papier]'], 150))
+         + A(M, 640, f'<div class="card" style="padding:40px 44px"><div class="body" style="font-size:34px">'
+                     f'Freelance, ce n’est pas «&nbsp;en attendant&nbsp;», ni «&nbsp;entre deux postes&nbsp;». '
+                     f'C’est un choix, et un savoir-faire.</div></div>', 936)
+         + A(M, 960, btn('Voir les profils : lien en bio', 'papier'))
+         + A(700, 920, icon(330, 'encre', 'papier', 'transform:rotate(6deg)')))
+    return page(n, W, H, b, 'orange')
+
+def post15(n):  # Tapis — sondage local
+    opts = [('A', 'orange', 'Au café'), ('B', 'jaune', 'En coworking'), ('C', 'menthe', 'À la médiathèque'), ('D', 'rose', 'Chez toi')]
+    cells = ''
+    for i, (k, c, t) in enumerate(opts):
+        x = M + (i % 2) * 480; y = 650 + (i // 2) * 186
+        cells += A(x, y, f'<div class="card" style="height:150px;display:flex;align-items:center;gap:24px;padding:0 28px">'
+                         f'<div class="num" style="width:78px;height:78px;flex:none;font-size:38px;background:{C[c]}">{k}</div>'
+                         f'<div style="font-weight:800;font-variation-settings:\'opsz\' 48;font-size:36px;letter-spacing:-.02em">{t}</div></div>', 456)
+    b = (A(M, M, logo(58, 'tapis'))
+         + A(760, 92, tampon('Montpellier', 19, 6, 'rgba(255,243,220,.85)'))
+         + A(M, 236, title(['Tu bosses', '[où, toi ?|jaune]'], 170))
+         + cells
+         + A(M, 1050, '<div class="body" style="font-size:31px;color:#fff3dc">Donne ta lettre et ton spot préféré.</div>', 936)
+         + A(M, 1140, btn('Réponds en commentaire')))
+    return page(n, W, H, b)
+
+POSTS_IG2 = [post10, post11, post12, post13, post14, post15]
+
 # ================================================================= export
 JOBS = []   # (nom html, sous-dossier, fichier, w, h)
 def job(name, folder, fname, w, h):
@@ -301,6 +402,9 @@ def build():
         n = f(f'post-{i:02d}')
         for net in ('instagram', 'facebook', 'linkedin'):
             job(n, f'{net}/posts', f'{net}_post-{i:02d}_1080x1350.png', W, H)
+    for i, f in enumerate(POSTS_IG2, 10):
+        n = f(f'post-{i:02d}')
+        job(n, 'instagram/posts', f'instagram_post-{i:02d}_1080x1350.png', W, H)
     # Photo de profil : export direct du plan de travail « 68 - photo de profil RS » de la charte
     # (sources/photo-de-profil_charte-PT68.png), copié tel quel sur les trois réseaux.
     for net in ('instagram', 'facebook', 'linkedin'):
